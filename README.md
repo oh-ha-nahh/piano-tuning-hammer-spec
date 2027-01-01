@@ -23,4 +23,4 @@ Yamaha tips are high quality, so building a custom tuning hammer to take them is
 * **Tap:** `1/8-27 NPT`
 * **Custom rod OD for DIY:** *0.4063"* hits the sweet spot for max compatibility in my opinion. *(traditional higher-grade hammers often use 10.9 mm)*
 
-Most classic, higher-grade tuning hammers use 1/8-27 NPT, though you will occasionally run into 1/8-27 NPT paired with oddball thread specs. Current Schaff heads in their catalog are stainless steel, whereas plain carbon steel heads are easier to modify and braze. Just strip any chrome plating off a steel head first so it doesn't interfere with brazing or welding.
+Most classic, higher-grade tuning hammers use 1/8-27 NPT (including Yamaha, though slightly oversized). You will occasionally run into oddball thread specs and even 1/8-27 NPS. Current Schaff heads in their catalog are stainless steel, whereas plain carbon steel heads are easier to modify and braze. Just strip any chrome plating off a steel head first so it doesn't interfere with brazing or welding. My personal observation is that SS feel a touch more noodly than steel heads.
