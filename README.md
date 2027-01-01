@@ -13,7 +13,7 @@ Matching tips and shafts/heads from the same brand and era gives the cleanest fi
 
 * **Yamaha Tip Spec:** `3/8-32` *(proprietary thread, typically paired with Yamaha's 45 mm, 10-degree head on a 1/8-27 NPT taper)*
 
-Yamaha tips are high quality, so building a custom tuning hammer to take them is worthwhile. You can also adapt a standard head by grinding down the existing male thread, brazing a sleeve/pipe or filling the section, and re-threading it to `3/8-32`. `3/8-32` dies are much more popular and can be auqired a lot cheaper than `3/8-30` dies.
+Yamaha tips are high quality, so building a custom tuning hammer to take them is worthwhile. You can also adapt a standard head by grinding down the existing male thread, brazing a sleeve/pipe or filling the section, and re-threading it to `3/8-32`. `3/8-32` dies are much more popular and can be acquired a lot cheaper than `3/8-30` dies.
 
 ---
 
